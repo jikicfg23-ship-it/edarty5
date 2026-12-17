@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10243e">
+<title>إدارتي | جمعية مسافة السكة لأعمال الخير</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <div class="login-card">
+    <div class="brand-mark">إ</div>
+    <h1>إدارتي ERP</h1>
+    <p>جمعية مسافة السكة لأعمال الخير</p>
+    <label>اسم المستخدم</label><input id="loginUser" value="admin" autocomplete="username">
+    <label>كلمة المرور</label><input id="loginPass" type="password" placeholder="كلمة المرور">
+    <button id="loginBtn" class="primary full">دخول</button>
+    <small>الدخول الأول: اسم المستخدم admin وكلمة المرور admin123 — غيّرها فوراً من الإعدادات.</small>
+    <div id="loginError" class="error"></div>
+  </div>
+</div>
+<div id="app" class="app hidden">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-brand"><div class="brand-mark small">إ</div><div><b>إدارتي ERP</b><small>نظام إدارة الجمعية</small></div></div>
+    <div class="org-mini">جمعية مسافة السكة لأعمال الخير</div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="dashboard">▦ <span>لوحة التحكم</span></button>
+      <button class="nav-item" data-page="beneficiaries">♙ <span>المستفيدون والأسر</span></button>
+      <button class="nav-item" data-page="assistance">♡ <span>المساعدات</span></button>
+      <button class="nav-item" data-page="inventory">▦ <span>المخزون والجرد</span></button>
+      <button class="nav-item" data-page="donations">＋ <span>التبرعات</span></button>
+      <button class="nav-item" data-page="expenses">－ <span>المصروفات</span></button>
+      <button class="nav-item" data-page="accounts">▤ <span>الخزائن والحسابات</span></button>
+      <button class="nav-item" data-page="structure">♧ <span>هيكل الجمعية</span></button>
+      <button class="nav-item" data-page="documents">▣ <span>المستندات</span></button>
+      <button class="nav-item" data-page="reports">▥ <span>التقارير</span></button>
+      <button class="nav-item" data-page="users">♙ <span>المستخدمون</span></button>
+      <button class="nav-item" data-page="settings">⚙ <span>الإعدادات</span></button>
+      <button class="nav-item" data-page="audit">◷ <span>سجل العمليات</span></button>
+      <button class="nav-item" data-page="trash">▣ <span>سلة المحذوفات</span></button>
+      <button class="nav-item" data-page="projects">▦ <span>المشروعات والحملات</span></button>
+      <button class="nav-item" data-page="tasks">✓ <span>المهام والتنبيهات</span></button>
+      <button class="nav-item" data-page="updates">↻ <span>مركز التحديثات</span></button>
+      <button class="nav-item" data-page="ledger">▤ <span>دفتر اليومية</span></button>
+      <button class="nav-item" data-page="approvals">✓ <span>الاعتمادات</span></button>
+      <button class="nav-item" data-page="assets">▣ <span>العهد والأصول الثابتة</span></button>
+      <button class="nav-item" data-page="employees">♙ <span>الموظفون والمتطوعون</span></button>
+      <button class="nav-item" data-page="meetings">▤ <span>محاضر مجلس الإدارة والاجتماعات</span></button>
+      <button class="nav-item" data-page="letters">✉ <span>الخطابات والمكاتبات الرسمية</span></button>
+      <button class="nav-item" data-page="archive">▣ <span>الأرشيف الإلكتروني</span></button>
+      <button class="nav-item" data-page="compliance">◷ <span>الامتثال والرقابة</span></button>
+      <button class="nav-item" data-page="backup">↻ <span>النسخ الاحتياطي والاستعادة</span></button>
+    </nav>
+    <div class="side-bottom"><span class="status-dot"></span> يعمل محلياً على هذا الجهاز</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn" aria-label="القائمة">☰</button>
+      <div><strong id="pageTitle">لوحة التحكم</strong><small id="today"></small></div>
+      <div class="top-actions"><span id="userBadge" class="user-badge">مدير النظام</span><button id="logoutBtn" class="outline">خروج</button></div>
+    </header>
+    <section id="content" class="content"></section>
+    <footer>إدارتي ERP <span>•</span> الإصدار 0.5 <span>•</span> بياناتك محفوظة محلياً في المتصفح</footer>
+  </main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-box"><div class="modal-head"><h3 id="modalTitle"></h3><button id="modalClose" class="icon-btn">×</button></div><div id="modalBody"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
